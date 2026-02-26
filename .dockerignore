@@ -1,0 +1,4 @@
+camera-onboarding-frontend/node_modules
+camera-onboarding-frontend/dist
+.git
+*.md
